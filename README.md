@@ -1,10 +1,5 @@
 # RTL-to-GDSII-Implementation-of-a-High-Performance-Router-ASIC-Using-Open-Source-EDA-Tools
 
-[![OS](https://img.shields.io/badge/OS-Ubuntu-orange)](#)
-[![tool](https://img.shields.io/badge/Tools-iverilog%20%7C%20gtkWAVE%20%7C%20yosys%20%7C%20Fault%20%7C%20Quaigh%20%7C%20OpenSTA%20%7C%20OpenROAD%20%7C%20klayout%20%7C%20Magic-blue)](#)
-[![language](https://img.shields.io/badge/Language-Verilog%20%7C%20tcl-red)](#)
-
-# RTL to GDSII — Router ASIC Implementation (Open Source)
 
 Complete end-to-end ASIC implementation flow for a Router Design using open-source and industry-style methodology.
 

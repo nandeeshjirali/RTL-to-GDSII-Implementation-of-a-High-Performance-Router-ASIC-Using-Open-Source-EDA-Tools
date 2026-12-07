@@ -1,4 +1,4 @@
-# RTL to GDSII – Router ASIC Implementation Using Open-Source EDA Tools
+# RTL to GDSII Implementation of Router ASIC Using Open-Source EDA Tools
 
 ## Project Overview
 

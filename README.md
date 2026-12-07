@@ -500,45 +500,9 @@ make --version
 
 The Fault, Quaigh and Sky130 PDK installations should also be checked using their respective installation configurations and executable commands.
 
----
 
-## 10. Getting Started
 
-### Clone the Repository
-
-Open the Ubuntu terminal and navigate to the directory where you want to store the project.
-
-```bash
-git clone https://github.com/inaved-semicon/RTL-TO-GDSII.git
-cd RTL-TO-GDSII
-```
-
-### Clean Previous Outputs
-
-The project includes a Makefile to remove generated outputs from previous executions.
-
-Before starting a fresh implementation flow, execute:
-
-```bash
-make clean
-```
-
-This command removes generated files such as:
-
-- Simulation outputs.
-- Synthesized netlists.
-- DFT outputs.
-- Timing reports.
-- Physical design databases.
-- Generated layout files.
-
-Source files, RTL code, testbenches, scripts and documentation are preserved according to the Makefile configuration.
-
-Cleaning the working directory helps maintain a reproducible implementation environment.
-
----
-
-## 11. Advantages of the Project
+## 10. Advantages of the Project
 
 - Provides practical understanding of the complete ASIC design flow.
 - Demonstrates the conversion of RTL into a physical chip layout.
@@ -552,7 +516,7 @@ Cleaning the working directory helps maintain a reproducible implementation envi
 
 ---
 
-## 12. Limitations
+## 11. Limitations
 
 - The project uses a specific router architecture and target technology.
 - Physical implementation depends on correct PDK and library configuration.
@@ -563,7 +527,7 @@ Cleaning the working directory helps maintain a reproducible implementation envi
 
 ---
 
-## 13. Applications
+## 12. Applications
 
 The concepts demonstrated in this project are useful in:
 
@@ -578,7 +542,7 @@ The concepts demonstrated in this project are useful in:
 
 ---
 
-## 14. Learning Outcomes
+## 13. Learning Outcomes
 
 After completing this project, the following technical concepts can be understood:
 
@@ -595,7 +559,7 @@ After completing this project, the following technical concepts can be understoo
 
 ---
 
-## 15. Conclusion
+## 14. Conclusion
 
 This project demonstrates an end-to-end ASIC implementation methodology for a 1×3 Router using open-source EDA tools and the Sky130 technology platform.
 
